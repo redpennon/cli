@@ -70,7 +70,7 @@
     "@types/node": "^22.14.1",
     "@vitest/coverage-v8": "^5.1.2",
     "esbuild": "^0.28.2",
-    "oclif": "^4.15.0",
+    "oclif": "^6.0.15",
     "typescript": "^5.8.3",
     "vitest": "^5.1.2"
   },
